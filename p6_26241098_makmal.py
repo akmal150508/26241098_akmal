@@ -1,6 +1,6 @@
 # Tugas Mahasiswa - Pertemuan 6
 # Operator Logika NOT, AND, OR, dan XOR
-# NIM: 26241088
+# NIM: 26241098
 
 # Input dua digit terakhir NIM
 a = int(input("Digit A: "))
